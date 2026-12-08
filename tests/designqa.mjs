@@ -6,6 +6,7 @@ const css = fs.readFileSync(path.join(root, "dist/tokens.css"), "utf8");
 const componentCss = fs.readFileSync(path.join(root, "src/CourseCard.css"), "utf8");
 const component = fs.readFileSync(path.join(root, "src/CourseCard.tsx"), "utf8");
 const tokens = fs.readFileSync(path.join(root, "tokens/tokens.json"), "utf8");
+const resolvedTokens = JSON.parse(fs.readFileSync(path.join(root, "dist/tokens.resolved.json"), "utf8"));
 const playground = fs.readFileSync(path.join(root, "playground/StorybookPlayground.tsx"), "utf8");
 
 const tests = [
@@ -53,8 +54,12 @@ const tests = [
       playground.includes("errorColor") &&
       /1200/.test(playground) &&
       /288/.test(playground)
-  }
-];
+  },
+  {
+    id: "MC-DQA-07",
+    name: "Error token: resolved feedback color is #FF8585",
+    pass: JSON.stringify(resolvedTokens).toUpperCase().includes("#FF8585")
+  },];
 
 const results = tests.map(test => ({
   id: test.id,
@@ -88,3 +93,5 @@ console.log(`\nDesign QA: ${passed}/${results.length} PASS`);
 console.log(`Report: ${output}`);
 
 if (passed !== results.length) process.exitCode = 1;
+
+
