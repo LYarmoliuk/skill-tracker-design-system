@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import CourseCard from "../src/CourseCard";
 import type { CourseCardStatus } from "../src/types";
 
-type Viewport = 1200 | 960 | 720 | 448 | 288;
+type Viewport = 1440 | 1024 | 768 | 480 | 320;
 
 export default function StorybookPlayground() {
   const [viewport, setViewport] = useState<Viewport>(1200);
@@ -131,7 +131,7 @@ export default function StorybookPlayground() {
             <p>Ширина області попереднього перегляду</p>
 
             <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
-              {([1200, 960, 720, 448, 288] as Viewport[]).map(width => (
+              {([1440, 1024, 768, 480, 320] as Viewport[]).map(width => (
                 <button
                   key={width}
                   className="storybook-button"
@@ -300,3 +300,4 @@ export default function StorybookPlayground() {
     </main>
   );
 }
+
