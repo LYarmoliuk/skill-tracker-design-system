@@ -1,10 +1,10 @@
 {
   "project": "Skill Tracker Design System",
   "version": "1.1.0",
-  "executedAt": "2026-12-08T13:30:25.468Z",
+  "executedAt": "2026-12-08T13:41:24.162Z",
   "summary": {
-    "total": 6,
-    "passed": 6,
+    "total": 7,
+    "passed": 7,
     "failed": 0,
     "result": "PASS"
   },
@@ -37,6 +37,11 @@
     {
       "id": "MC-DQA-06",
       "name": "Component behavior: стани, обмеження цілі та Playground",
+      "status": "PASS"
+    },
+    {
+      "id": "MC-DQA-07",
+      "name": "Error token: resolved feedback color is #FF8585",
       "status": "PASS"
     }
   ]
