@@ -1,0 +1,377 @@
+{
+  "color.white": {
+    "$type": "color",
+    "$value": "#FFFFFF",
+    "$level": "primitive"
+  },
+  "color.navy.600": {
+    "$type": "color",
+    "$value": "#1E3560",
+    "$level": "primitive"
+  },
+  "color.navy.700": {
+    "$type": "color",
+    "$value": "#14233F",
+    "$level": "primitive"
+  },
+  "color.navy.800": {
+    "$type": "color",
+    "$value": "#091C3C",
+    "$level": "primitive"
+  },
+  "color.navy.900": {
+    "$type": "color",
+    "$value": "#04132D",
+    "$level": "primitive"
+  },
+  "color.navy.950": {
+    "$type": "color",
+    "$value": "#000B1E",
+    "$level": "primitive"
+  },
+  "color.gray.300": {
+    "$type": "color",
+    "$value": "#AFB3B9",
+    "$level": "primitive"
+  },
+  "color.gray.400": {
+    "$type": "color",
+    "$value": "#8D98AD",
+    "$level": "primitive"
+  },
+  "color.blue.600": {
+    "$type": "color",
+    "$value": "#0A6CE0",
+    "$level": "primitive"
+  },
+  "color.blue.700": {
+    "$type": "color",
+    "$value": "#0045C7",
+    "$level": "primitive"
+  },
+  "color.cyan.300": {
+    "$type": "color",
+    "$value": "#5EE1FF",
+    "$level": "primitive"
+  },
+  "color.cyan.400": {
+    "$type": "color",
+    "$value": "#00D0FE",
+    "$level": "primitive"
+  },
+  "color.green.400": {
+    "$type": "color",
+    "$value": "#01EF95",
+    "$level": "primitive"
+  },
+  "color.coral.400": {
+    "$type": "color",
+    "$value": "#FF8585",
+    "$level": "primitive"
+  },
+  "color.amber.300": {
+    "$type": "color",
+    "$value": "#FFD84D",
+    "$level": "primitive"
+  },
+  "color.surface.page": {
+    "$type": "color",
+    "$value": "#000B1E",
+    "$level": "semantic"
+  },
+  "color.surface.card": {
+    "$type": "color",
+    "$value": "#04132D",
+    "$level": "semantic"
+  },
+  "color.surface.raised": {
+    "$type": "color",
+    "$value": "#091C3C",
+    "$level": "semantic"
+  },
+  "color.surface.track": {
+    "$type": "color",
+    "$value": "#14233F",
+    "$level": "semantic"
+  },
+  "color.border.subtle": {
+    "$type": "color",
+    "$value": "#1E3560",
+    "$level": "semantic"
+  },
+  "color.text.primary": {
+    "$type": "color",
+    "$value": "#FFFFFF",
+    "$level": "semantic"
+  },
+  "color.text.secondary": {
+    "$type": "color",
+    "$value": "#AFB3B9",
+    "$level": "semantic"
+  },
+  "color.action.primary.start": {
+    "$type": "color",
+    "$value": "#0A6CE0",
+    "$level": "semantic"
+  },
+  "color.action.primary.end": {
+    "$type": "color",
+    "$value": "#0045C7",
+    "$level": "semantic"
+  },
+  "color.action.primary.text": {
+    "$type": "color",
+    "$value": "#FFFFFF",
+    "$level": "semantic"
+  },
+  "color.accent.default": {
+    "$type": "color",
+    "$value": "#00D0FE",
+    "$level": "semantic"
+  },
+  "color.feedback.success": {
+    "$type": "color",
+    "$value": "#01EF95",
+    "$level": "semantic"
+  },
+  "color.feedback.error": {
+    "$type": "color",
+    "$value": "#FF8585",
+    "$level": "semantic"
+  },
+  "color.feedback.warning": {
+    "$type": "color",
+    "$value": "#FFD84D",
+    "$level": "semantic"
+  },
+  "color.focus.ring": {
+    "$type": "color",
+    "$value": "#5EE1FF",
+    "$level": "semantic"
+  },
+  "color.state.disabled.bg": {
+    "$type": "color",
+    "$value": "#14233F",
+    "$level": "semantic"
+  },
+  "color.state.disabled.fg": {
+    "$type": "color",
+    "$value": "#8D98AD",
+    "$level": "semantic"
+  },
+  "space.100": {
+    "$type": "dimension",
+    "$value": "4px",
+    "$level": "primitive"
+  },
+  "space.200": {
+    "$type": "dimension",
+    "$value": "8px",
+    "$level": "primitive"
+  },
+  "space.300": {
+    "$type": "dimension",
+    "$value": "12px",
+    "$level": "primitive"
+  },
+  "space.400": {
+    "$type": "dimension",
+    "$value": "16px",
+    "$level": "primitive"
+  },
+  "radius.md": {
+    "$type": "dimension",
+    "$value": "12px",
+    "$level": "primitive"
+  },
+  "radius.lg": {
+    "$type": "dimension",
+    "$value": "16px",
+    "$level": "primitive"
+  },
+  "radius.full": {
+    "$type": "dimension",
+    "$value": "9999px",
+    "$level": "primitive"
+  },
+  "radius.card": {
+    "$type": "dimension",
+    "$value": "16px",
+    "$level": "semantic"
+  },
+  "radius.control": {
+    "$type": "dimension",
+    "$value": "12px",
+    "$level": "semantic"
+  },
+  "size.44": {
+    "$type": "dimension",
+    "$value": "44px",
+    "$level": "primitive"
+  },
+  "size.touch.min": {
+    "$type": "dimension",
+    "$value": "44px",
+    "$level": "semantic"
+  },
+  "font.size.300": {
+    "$type": "dimension",
+    "$value": "14px",
+    "$level": "primitive"
+  },
+  "font.size.400": {
+    "$type": "dimension",
+    "$value": "16px",
+    "$level": "primitive"
+  },
+  "font.weight.regular": {
+    "$type": "fontWeight",
+    "$value": 400,
+    "$level": "primitive"
+  },
+  "font.weight.semibold": {
+    "$type": "fontWeight",
+    "$value": 600,
+    "$level": "primitive"
+  },
+  "spacing.card.padding": {
+    "$type": "dimension",
+    "$value": "16px",
+    "$level": "semantic"
+  },
+  "spacing.card.gap": {
+    "$type": "dimension",
+    "$value": "12px",
+    "$level": "semantic"
+  },
+  "typography.title.size": {
+    "$type": "dimension",
+    "$value": "16px",
+    "$level": "semantic"
+  },
+  "typography.title.weight": {
+    "$type": "fontWeight",
+    "$value": 600,
+    "$level": "semantic"
+  },
+  "typography.meta.size": {
+    "$type": "dimension",
+    "$value": "14px",
+    "$level": "semantic"
+  },
+  "course-card.bg": {
+    "$type": "color",
+    "$value": "#04132D",
+    "$level": "component"
+  },
+  "course-card.padding": {
+    "$type": "dimension",
+    "$value": "16px",
+    "$level": "component"
+  },
+  "course-card.gap": {
+    "$type": "dimension",
+    "$value": "12px",
+    "$level": "component"
+  },
+  "course-card.radius": {
+    "$type": "dimension",
+    "$value": "16px",
+    "$level": "component"
+  },
+  "course-card.border.default": {
+    "$type": "color",
+    "$value": "#1E3560",
+    "$level": "component"
+  },
+  "course-card.border.alert": {
+    "$type": "color",
+    "$value": "#FF8585",
+    "$level": "component"
+  },
+  "course-card.title.color": {
+    "$type": "color",
+    "$value": "#FFFFFF",
+    "$level": "component"
+  },
+  "course-card.title.size": {
+    "$type": "dimension",
+    "$value": "16px",
+    "$level": "component"
+  },
+  "course-card.title.weight": {
+    "$type": "fontWeight",
+    "$value": 600,
+    "$level": "component"
+  },
+  "course-card.meta.color": {
+    "$type": "color",
+    "$value": "#AFB3B9",
+    "$level": "component"
+  },
+  "course-card.meta.size": {
+    "$type": "dimension",
+    "$value": "14px",
+    "$level": "component"
+  },
+  "course-card.progress.fill": {
+    "$type": "color",
+    "$value": "#01EF95",
+    "$level": "component"
+  },
+  "course-card.progress.track": {
+    "$type": "color",
+    "$value": "#14233F",
+    "$level": "component"
+  },
+  "course-card.badge.alert.fg": {
+    "$type": "color",
+    "$value": "#FF8585",
+    "$level": "component"
+  },
+  "course-card.action.bg-start": {
+    "$type": "color",
+    "$value": "#0A6CE0",
+    "$level": "component"
+  },
+  "course-card.action.bg-end": {
+    "$type": "color",
+    "$value": "#0045C7",
+    "$level": "component"
+  },
+  "course-card.action.fg": {
+    "$type": "color",
+    "$value": "#FFFFFF",
+    "$level": "component"
+  },
+  "course-card.action.height": {
+    "$type": "dimension",
+    "$value": "44px",
+    "$level": "component"
+  },
+  "course-card.stepper.size": {
+    "$type": "dimension",
+    "$value": "44px",
+    "$level": "component"
+  },
+  "course-card.stepper.fg": {
+    "$type": "color",
+    "$value": "#00D0FE",
+    "$level": "component"
+  },
+  "course-card.focus-ring": {
+    "$type": "color",
+    "$value": "#5EE1FF",
+    "$level": "component"
+  },
+  "course-card.disabled.bg": {
+    "$type": "color",
+    "$value": "#14233F",
+    "$level": "component"
+  },
+  "course-card.disabled.fg": {
+    "$type": "color",
+    "$value": "#8D98AD",
+    "$level": "component"
+  }
+}
