@@ -1,0 +1,14 @@
+{
+  "project": "Skill Tracker Design System",
+  "version": "1.1.0-initial",
+  "summary": { "total": 6, "passed": 5, "failed": 1, "result": "FAIL" },
+  "tests": [
+    { "id": "MC-DQA-01", "status": "FAIL" },
+    { "id": "MC-DQA-02", "status": "PASS" },
+    { "id": "MC-DQA-03", "status": "PASS" },
+    { "id": "MC-DQA-04", "status": "PASS" },
+    { "id": "MC-DQA-05", "status": "PASS" },
+    { "id": "MC-DQA-06", "status": "PASS" }
+  ],
+  "note": "Initial test assertion expected tier names in the JSON root; assertion was corrected to validate token categories and generated CSS variables."
+}

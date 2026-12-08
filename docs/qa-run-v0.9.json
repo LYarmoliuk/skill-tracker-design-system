@@ -1,0 +1,14 @@
+{
+  "project": "Skill Tracker Design System",
+  "version": "0.9.0",
+  "summary": { "total": 6, "passed": 2, "failed": 4, "result": "FAIL" },
+  "tests": [
+    { "id": "MC-DQA-01", "status": "PASS" },
+    { "id": "MC-DQA-02", "status": "FAIL" },
+    { "id": "MC-DQA-03", "status": "FAIL" },
+    { "id": "MC-DQA-04", "status": "FAIL" },
+    { "id": "MC-DQA-05", "status": "FAIL" },
+    { "id": "MC-DQA-06", "status": "PASS" }
+  ],
+  "note": "Initial baseline snapshot before BUG-001 through BUG-004 fixes."
+}
